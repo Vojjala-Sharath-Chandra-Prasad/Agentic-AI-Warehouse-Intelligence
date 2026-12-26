@@ -1,0 +1,19 @@
+﻿service_id,warehouse_id,category,name_demo,latitude_demo,longitude_demo,distance_km_straight,status
+SV011,WH01,Fuel,Patancheru Demo Hub Fuel demo,17.5403,78.2675,0.56,active
+SV012,WH01,Truck parking,Patancheru Demo Hub Truck parking demo,17.5453,78.2675,1.11,active
+SV013,WH01,Repair,Patancheru Demo Hub Repair demo,17.5503,78.2675,1.67,active
+SV021,WH02,Fuel,Medchal Demo Hub Fuel demo,17.6378,78.4844,0.56,active
+SV022,WH02,Truck parking,Medchal Demo Hub Truck parking demo,17.6428,78.4844,1.11,active
+SV023,WH02,Repair,Medchal Demo Hub Repair demo,17.6478,78.4844,1.67,active
+SV031,WH03,Fuel,Shamshabad Demo Hub Fuel demo,17.2483,78.4324,0.56,active
+SV032,WH03,Truck parking,Shamshabad Demo Hub Truck parking demo,17.2533,78.4324,1.11,active
+SV033,WH03,Repair,Shamshabad Demo Hub Repair demo,17.2583,78.4324,1.67,active
+SV041,WH04,Fuel,Uppal Demo Hub Fuel demo,17.4138,78.5621,0.56,active
+SV042,WH04,Truck parking,Uppal Demo Hub Truck parking demo,17.4188,78.5621,1.11,active
+SV043,WH04,Repair,Uppal Demo Hub Repair demo,17.4238,78.5621,1.67,active
+SV051,WH05,Fuel,Sangareddy Demo Hub Fuel demo,17.6328,78.0897,0.56,active
+SV052,WH05,Truck parking,Sangareddy Demo Hub Truck parking demo,17.6378,78.0897,1.11,active
+SV053,WH05,Repair,Sangareddy Demo Hub Repair demo,17.6428,78.0897,1.67,active
+SV061,WH06,Fuel,Jeedimetla Demo Hub Fuel demo,17.5231,78.451,0.56,active
+SV062,WH06,Truck parking,Jeedimetla Demo Hub Truck parking demo,17.5281,78.451,1.11,active
+SV063,WH06,Repair,Jeedimetla Demo Hub Repair demo,17.5331,78.451,1.67,active

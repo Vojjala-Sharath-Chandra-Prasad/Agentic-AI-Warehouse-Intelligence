@@ -1,0 +1,9 @@
+﻿product_id,supplier_id,sku,name,category,unit,unit_price_inr,supplier_stock,status
+PDT01,S01,SKU-001,Corrugated cartons,Packaging,piece,42,2500,active
+PDT02,S01,SKU-002,Stretch wrap,Packaging,roll,180,800,active
+PDT03,S01,SKU-003,Pallet covers,Packaging,piece,95,1000,active
+PDT04,S01,SKU-004,Wooden pallets,Handling,piece,850,150,active
+PDT05,S01,SKU-005,Packing tape,Packaging,roll,55,1800,active
+PDT06,S01,SKU-006,Safety gloves,Safety,pair,120,600,active
+PDT07,S02,SKU-007,Storage bins,Handling,piece,320,400,active
+PDT08,S02,SKU-008,Barcode labels,Packaging,roll,140,900,active

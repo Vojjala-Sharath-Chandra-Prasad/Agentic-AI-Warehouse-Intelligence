@@ -1,0 +1,7 @@
+﻿road_id,location_id,road_name_demo,distance_to_highway_km_demo,connectivity_score
+RD01,L01,Patancheru highway access,1.6,92
+RD02,L02,Medchal highway access,2.2,90
+RD03,L03,Shamshabad highway access,2.8,95
+RD04,L04,Uppal highway access,3.4,84
+RD05,L05,Sangareddy highway access,4.0,80
+RD06,L06,Jeedimetla highway access,4.6,88

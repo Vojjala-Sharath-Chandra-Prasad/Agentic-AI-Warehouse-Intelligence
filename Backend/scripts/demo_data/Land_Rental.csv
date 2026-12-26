@@ -1,0 +1,7 @@
+﻿listing_id,owner_id,location_id,parcel_m2,sale_inr_m2,rent_inr_m2_month,status
+LR01,W01,L01,3000,7000,145,available
+LR02,W01,L02,4000,7500,135,available
+LR03,W01,L03,3500,8000,180,available
+LR04,W02,L04,2800,8500,160,available
+LR05,W02,L05,5000,9000,110,available
+LR06,W02,L06,3200,9500,155,available

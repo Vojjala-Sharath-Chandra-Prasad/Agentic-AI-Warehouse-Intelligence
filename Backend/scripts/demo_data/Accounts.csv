@@ -1,0 +1,7 @@
+﻿account_id,role,display_name,organization,email_placeholder,status,theme
+C01,company,Demo Company Manager,Deccan Retail Demo,company@example.invalid,active,light
+C02,company,Demo Foods Manager,Telangana Foods Demo,foods@example.invalid,active,light
+W01,warehouse_owner,Demo Owner,Deccan Storage Demo,owner@example.invalid,active,light
+W02,warehouse_owner,Demo Owner Two,Metro Storage Demo,owner2@example.invalid,active,light
+S01,supplier,Demo Supplier,PackPro Demo,supplier@example.invalid,active,light
+S02,supplier,Demo Supplier Two,StockWorks Demo,supplier2@example.invalid,active,light

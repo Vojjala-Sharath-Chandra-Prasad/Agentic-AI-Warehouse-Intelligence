@@ -1,0 +1,7 @@
+{
+  "name": "warehouse-otp-mailer",
+  "private": true,
+  "dependencies": {
+    "nodemailer": "10.6.7"
+  }
+}

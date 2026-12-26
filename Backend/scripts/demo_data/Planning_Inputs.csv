@@ -1,0 +1,7 @@
+﻿location_id,demand_score_demo,road_score,rent_inr_m2_month,service_score_demo,population_demo
+L01,90,92,145,80,155000
+L02,85,90,135,80,125000
+L03,75,95,180,80,85000
+L04,92,84,160,80,220000
+L05,70,80,110,80,150000
+L06,88,88,155,80,210000

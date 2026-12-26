@@ -1,0 +1,7 @@
+﻿request_id,company_id,owner_id,location_id,requested_m2,budget_inr_month,submitted_date,status
+R01,C01,W01,L01,800,140000,2026-12-01,approved
+R02,C01,W01,L02,900,150000,2026-12-15,proposal_published
+R03,C01,W01,L03,700,150000,2026-12-17,under_review
+R04,C01,W02,L05,1000,130000,2026-12-18,pending
+R05,C02,W02,L06,600,110000,2026-12-05,approved
+R06,C01,W02,L04,500,90000,2026-12-14,rejected

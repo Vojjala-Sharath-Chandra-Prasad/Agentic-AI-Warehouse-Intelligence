@@ -1,0 +1,4 @@
+﻿proposal_id,request_id,warehouse_id,offered_m2,rent_inr_m2_month,monthly_total_inr,published_date,status
+P01,R01,WH01,800,145,116000,2026-12-02,accepted
+P02,R02,WH02,900,135,121500,2026-12-16,published
+P03,R05,WH06,600,155,93000,2026-12-06,accepted

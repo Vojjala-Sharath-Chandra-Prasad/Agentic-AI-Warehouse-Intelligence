@@ -1,0 +1,4 @@
+﻿notification_id,account_id,message,date,read
+N01,C01,Proposal P02 ready for review,2026-12-16,False
+N02,W01,Request R03 awaiting review,2026-12-17,False
+N03,S01,Purchase order PO007 awaiting response,2026-12-17,False

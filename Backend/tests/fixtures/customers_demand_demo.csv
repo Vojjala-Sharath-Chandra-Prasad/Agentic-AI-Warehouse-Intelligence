@@ -1,0 +1,6 @@
+customer_id,customer_name,customer_location,segment,order_frequency,latitude,longitude,data_source,is_demo
+DEMO-CUST-01,Deccan Supermarkets Pvt Ltd,"Gachibowli, Hyderabad, Telangana",Retail,64,17.4401,78.3489,DEMO DATA,true
+DEMO-CUST-02,Coromandel Components Ltd,"Guindy Industrial Estate, Chennai, Tamil Nadu",Enterprise,42,13.0067,80.2206,DEMO DATA,true
+DEMO-CUST-03,Western Retail Supply,"Andheri East, Mumbai, Maharashtra",E-commerce,88,19.1136,72.8697,DEMO DATA,true
+DEMO-CUST-04,Kaveri Precision Exports,"Electronic City Phase 1, Bengaluru, Karnataka",Distributor,51,12.8452,77.6602,DEMO DATA,true
+DEMO-CUST-05,Sahyadri Auto Assembly,"Hinjewadi Phase 2, Pune, Maharashtra",Enterprise,47,18.5913,73.7389,DEMO DATA,true

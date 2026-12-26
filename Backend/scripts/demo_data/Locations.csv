@@ -1,0 +1,7 @@
+﻿location_id,city,state,latitude_demo,longitude_demo,population_demo,road_score,rent_inr_m2_month
+L01,Patancheru,Telangana,17.5323,78.2645,155000,92,145
+L02,Medchal,Telangana,17.6298,78.4814,125000,90,135
+L03,Shamshabad,Telangana,17.2403,78.4294,85000,95,180
+L04,Uppal,Telangana,17.4058,78.5591,220000,84,160
+L05,Sangareddy,Telangana,17.6248,78.0867,150000,80,110
+L06,Jeedimetla,Telangana,17.5151,78.448,210000,88,155

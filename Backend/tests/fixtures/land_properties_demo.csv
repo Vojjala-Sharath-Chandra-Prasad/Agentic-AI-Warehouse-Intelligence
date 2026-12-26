@@ -1,0 +1,6 @@
+site_code,land_location,address,city,state,postal_code,country,available_area_m2,land_cost_inr_sqm,rental_cost_inr_sqm_month,zoning,latitude,longitude,data_source,is_demo
+DEMO-HYD-01,"Shamshabad Cargo Corridor Plot 14","NH-44 Logistics Belt, Shamshabad",Hyderabad,Telangana,501218,India,12500,15200,255,Logistics Park,17.2468,78.4362,DEMO DATA,true
+DEMO-HYD-02,"Patancheru IDA Phase II","Patancheru Industrial Development Area",Hyderabad,Telangana,502319,India,9800,12800,210,Industrial,17.5326,78.2644,DEMO DATA,true
+DEMO-MAA-01,"Sriperumbudur Sipcot Sector B","Bangalore Highway NH-48, Sriperumbudur",Chennai,Tamil Nadu,602105,India,14000,14500,245,Logistics Park,12.9712,79.9525,DEMO DATA,true
+DEMO-BOM-01,"Taloja MIDC Parcel 88","Taloja Industrial Zone, Navi Mumbai",Mumbai,Maharashtra,410208,India,11200,21500,315,Industrial,19.0645,73.1304,DEMO DATA,true
+DEMO-BLR-01,"Hosur Road Logistics Annex","Bommasandra Industrial Area",Bengaluru,Karnataka,560099,India,10500,18400,280,Commercial,12.8168,77.6975,DEMO DATA,true

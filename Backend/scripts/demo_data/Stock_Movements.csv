@@ -1,0 +1,10 @@
+﻿movement_id,inventory_id,date,type,quantity,order_id
+M01R,I01,2026-12-10,receipt,200,PO001
+M02R,I02,2026-12-11,receipt,80,PO002
+M03R,I03,2026-12-12,receipt,112,PO003
+M01I,I01,2026-12-18,issue,180,
+M02I,I02,2026-12-18,issue,60,
+M03I,I03,2026-12-18,issue,100,
+M04I,I04,2026-12-18,issue,35,
+M05I,I05,2026-12-18,issue,10,
+M06I,I06,2026-12-18,issue,15,

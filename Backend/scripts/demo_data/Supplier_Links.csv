@@ -1,0 +1,4 @@
+﻿company_id,supplier_id,relationship_status,lead_days_demo
+C01,S01,active,3
+C01,S02,active,4
+C02,S01,active,3

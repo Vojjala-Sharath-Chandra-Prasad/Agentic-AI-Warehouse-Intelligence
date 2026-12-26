@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0b1117;
+  --deep-teal: #064e3b;
+  --emerald: #059669;
+  --lime: #84cc16;
+  --cyan: #0284c7;
+  --cloud: #f8fafc;
+
+  --canvas: #f8fafc;
+  --surface: #ffffff;
+  --surface-subtle: #f1f5f9;
+  --surface-hover: #f8fafc;
+  --ink: #0f172a;
+  --ink-secondary: #334155;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --line-strong: #cbd5e1;
+
+  --accent: #047857;
+  --accent-hover: #065f46;
+  --accent-soft: #ecfdf5;
+  --accent-ink: #065f46;
+
+  --sidebar-bg: #0b1117;
+  --sidebar-border: #1e293b;
+  --sidebar-text: #cbd5e1;
+  --sidebar-muted: #94a3b8;
+  --sidebar-active-bg: #112a24;
+  --sidebar-active-bar: #10b981;
+
+  --chart-grid: #e2e8f0;
+  --chart-tick: #64748b;
+  --tooltip-bg: #ffffff;
+  --tooltip-border: #e2e8f0;
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+[data-theme="dark"] {
+  --navy: #070a0f;
+  --cloud: #0b1017;
+
+  --canvas: #0b1017;
+  --surface: #111822;
+  --surface-subtle: #182230;
+  --surface-hover: #1a2636;
+  --ink: #f1f5f9;
+  --ink-secondary: #cbd5e1;
+  --muted: #94a3b8;
+  --line: #1f2b3a;
+  --line-strong: #334155;
+
+  --accent: #10b981;
+  --accent-hover: #059669;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+  --accent-ink: #6ee7b7;
+
+  --sidebar-bg: #070a0f;
+  --sidebar-border: #1a2433;
+  --sidebar-text: #cbd5e1;
+  --sidebar-muted: #64748b;
+  --sidebar-active-bg: rgba(16, 185, 129, 0.14);
+  --sidebar-active-bar: #10b981;
+
+  --chart-grid: #1e293b;
+  --chart-tick: #94a3b8;
+  --tooltip-bg: #111822;
+  --tooltip-border: #334155;
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.32);
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope Variable', system-ui, -apple-system, sans-serif;
+  background-color: var(--canvas);
+  color: var(--ink);
+  transition: background-color 0.18s ease, color 0.18s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular, .wh-stat strong, .m8-kpi strong, .metric strong, .m8-table td, .records td {
+  font-variant-numeric: tabular-nums;
+}
+
+button:not(:disabled), select, summary { cursor: pointer; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.brand { display: inline-flex; align-items: center; gap: 10px; color: #f8fafc; font-size: 17px; font-weight: 800; letter-spacing: -.035em; line-height: 1.15; }
+.brand svg { flex: none; padding: 6px; border-radius: 9px; color: #0b1117; background: #10b981; }
+.brand strong { color: #34d399; font-weight: 800; }
+.sidebar .brand { font-size: 16px; }
+.sidebar .brand strong { display: block; }
+
+.wi-dialog { width: min(480px, 92vw); margin: auto; padding: 24px; border-radius: 14px; background: var(--surface); color: var(--ink-secondary); border: 1px solid var(--line); font-size: 14px; line-height: 1.65; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3); }
+.wi-dialog::backdrop { background: rgba(6, 12, 20, 0.62); }
+.wi-dialog > header { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 16px; }
+.wi-dialog h2 { color: var(--ink); font-size: 18px; font-weight: 800; }
+.wi-dialog > header button { background: var(--surface-subtle); color: var(--ink); padding: 6px; border-radius: 8px; }
+
+/* Dark theme coverage across specialized Module 2-7 analytical views */
+[data-theme="dark"] .dm-tab,
+[data-theme="dark"] .dm-btn-secondary,
+[data-theme="dark"] .dm-layer-pill,
+[data-theme="dark"] .ca-agent-card,
+[data-theme="dark"] .ca-controls input,
+[data-theme="dark"] .aa-controls input,
+[data-theme="dark"] .aa-layer-btn,
+[data-theme="dark"] .ce-controls input,
+[data-theme="dark"] .pa-controls input,
+[data-theme="dark"] .ca-input,
+[data-theme="dark"] .dm-detail-list div,
+[data-theme="dark"] .dm-info-panel,
+[data-theme="dark"] .dm-drop,
+[data-theme="dark"] .ca-explain-box,
+[data-theme="dark"] .aa-metric-card,
+[data-theme="dark"] .ce-compare-card,
+[data-theme="dark"] .ce-eval-tile {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+[data-theme="dark"] .dm-preview th,
+[data-theme="dark"] .ca-controls,
+[data-theme="dark"] .aa-controls,
+[data-theme="dark"] .ce-controls,
+[data-theme="dark"] .pa-controls {
+  background: var(--surface-subtle);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+[data-theme="dark"] .dm-tab.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .dm-shell .records :is(td, th):last-child {
+  background: var(--surface);
+}
+
+[data-theme="dark"] .pa-comparison .pa-active,
+[data-theme="dark"] .ca-table .ca-active,
+[data-theme="dark"] .aa-table .aa-active,
+[data-theme="dark"] .ce-table .ce-active {
+  background: var(--accent-soft);
+}

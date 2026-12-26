@@ -1,0 +1,188 @@
+# Environment & secret files (never commit API keys)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+Backend/.pytest_tmp/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+Frontend/test-results/
+Frontend/playwright-report/
+coverage/
+.coverage
+htmlcov/
+
+# Logs & local artifacts
+*.log
+.DS_Store
+*.tmp
+*.bak
+*.swp
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+*.cnf
+*.dump
+*.sql.gz
+*.sql.zip
+backups/
+*.sql.bak
+*.local.sql
+*_backup.sql
+*_dump.sql
+credentials*.json
+service-account*.json
+.idea/
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+
+# ==========================================
+# Additional repository security protections
+# ==========================================
+
+# Additional environment files
+*.env
+.envrc
+
+# Python generated files and caches
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.mypy_cache/
+.tox/
+.nox/
+.hypothesis/
+.coverage.*
+coverage.xml
+
+# Node and build caches
+.npm/
+.pnpm-store/
+.vite/
+.cache/
+dist/
+build/
+
+# Additional browser testing artifacts
+blob-report/
+playwright/.cache/
+
+# Generated data and temporary outputs
+/Backend/data_generation/output/
+/Backend/uploads/
+/Backend/exports/
+/Backend/generated_reports/
+/Backend/tmp/
+
+# Private datasets
+/datasets/private/
+/datasets/raw/
+/datasets/uploads/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Database backups
+/DataBase/backups/
+/DataBase/dumps/
+/DataBase/local/
+/DataBase/data/
+/DataBase/*.sql
+
+# Standalone credentials and secret storage
+secrets/
+credentials/
+secrets.json
+secrets.yaml
+secrets.yml
+secrets.toml
+*service-account*.json
+
+# SSH keys and private certificates
+.ssh/
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+*.ppk
+*.keystore
+
+# Local AI development tool settings
+.antigravity/
+.codex/
+.gemini/
+.cursor/
+.history/
+
+# Additional temporary files
+*.temp
+*.pid
+*.orig
+*.old
+Desktop.ini
+~$*
+
+# Generated project inventories
+/testing/PROJECT_TREE.txt
+/testing/PROJECT_FILES.txt
+
+# Local security scanner reports
+gitleaks-report.json
+gitleaks-report.sarif
+
+# Preserve safe environment templates
+!.env.example
+!**/.env.example
+
+# Additional service credentials
+service_account*.json
+*service_account*.json
+client_secret*.json
+client_secrets*.json
+*.keystore.json
+
+# Additional private key and certificate formats
+*.der
+*.p8
+*.pkcs8
+
+# Database exports
+*.sql
+
+# Allow reviewed SQL schema and setup scripts
+!/DataBase/schema.sql
+!/DataBase/init.sql
+
+# ==========================================
+# Local-only documentation and project resources
+# ==========================================
+
+/Docs/
+/datasets/demo/
+/project_preparation/
+/testing/
+/.gitignore.md
+/memory.md
+/tasks.md

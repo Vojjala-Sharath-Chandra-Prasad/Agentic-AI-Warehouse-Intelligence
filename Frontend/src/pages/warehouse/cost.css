@@ -1,0 +1,46 @@
+.ce-controls {
+  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 14px;
+  padding:12px 16px; border-radius:12px; background:#e4f5f1; border:1px solid #bee6dc; color:#17544e; font-size:13px;
+}
+.ce-controls label { display:flex; align-items:center; gap:8px; font-weight:750; }
+.ce-controls select {
+  background:white; border:1px solid #a7cfc4; border-radius:9px; padding:8px 10px; font-weight:700; color:#0d2c37;
+}
+.ce-grid { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr); gap:18px; }
+.ce-charts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.ce-side-grid {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin-top:14px;
+}
+.ce-compare-card {
+  padding:16px; border-radius:12px; border:1px solid #dce8ec; background:#fbfefe; display:grid; gap:10px;
+}
+.ce-compare-card header { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+.ce-compare-card h3 { font-size:14px; font-weight:800; color:#10253a; margin:0; }
+.ce-compare-card small { display:block; color:var(--muted); font-size:11px; margin-top:2px; }
+.ce-compare-card dl { display:grid; gap:7px; margin:0; }
+.ce-compare-card dl div {
+  display:flex; justify-content:space-between; gap:8px; font-size:12px; padding-top:6px; border-top:1px dashed #e2edf1;
+}
+.ce-compare-card dt { color:#52677c; }
+.ce-compare-card dd { margin:0; font-weight:750; color:#10253a; text-align:right; }
+.ce-eval-meta {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; padding:16px 20px; border-top:1px solid var(--line);
+}
+.ce-eval-tile { padding:10px 12px; border-radius:10px; background:#f7fbfc; border:1px solid #e3eef2; }
+.ce-eval-tile span { display:block; font-size:11px; color:#52677c; }
+.ce-eval-tile b { display:block; margin-top:3px; font-size:14px; color:#10253a; }
+.ce-table .ce-active { background:#eefbf6; }
+.ce-table th,.ce-table td { padding:11px 10px; }
+.ce-table th button { text-align:left; white-space:normal; line-height:1.25; }
+.ce-table td button { text-align:left; white-space:normal; overflow-wrap:anywhere; }
+.ce-table small { display:block; color:#52677c; font-size:11px; margin-top:2px; }
+.ce-check { display:inline-flex; align-items:center; justify-content:center; gap:6px; cursor:pointer; font-size:12px; font-weight:700; }
+.ce-check input { width:16px; height:16px; accent-color:#008268; cursor:pointer; }
+@media(max-width:1100px) {
+  .ce-grid,.ce-charts { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:740px) {
+  .ce-controls { padding:12px; }
+  .ce-eval-meta { grid-template-columns:minmax(0,1fr); }
+  .ce-table td button { text-align:right; }
+}

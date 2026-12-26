@@ -1,0 +1,7 @@
+﻿inventory_id,company_id,warehouse_id,product_id,opening_qty,received_qty,issued_qty,on_hand_qty,reorder_level
+I01,C01,WH01,PDT01,50,200,180,70,100
+I02,C01,WH01,PDT02,50,80,60,70,40
+I03,C01,WH01,PDT03,50,112,100,62,80
+I04,C01,WH01,PDT04,50,0,35,15,20
+I05,C01,WH01,PDT05,50,0,10,40,20
+I06,C01,WH01,PDT06,50,0,15,35,20

@@ -1,0 +1,6 @@
+name,city,address,state,postal_code,country,latitude,longitude,warehouse_type,capacity,used,monthly_rental_cost_inr,availability_status,data_source,is_demo
+Shamshabad Multi-Modal Logistics Hub,Hyderabad,"RGIA Cargo Road, Shamshabad",Telangana,501218,India,17.2403,78.4294,Ambient,15000,6200,325000.00,Available,DEMO DATA,true
+Sriperumbudur Automotive Freight Depot,Chennai,"SIPOT Industrial Park, Sriperumbudur",Tamil Nadu,602105,India,12.9675,79.9419,Industrial,12000,4800,295000.00,Available,DEMO DATA,true
+Bhiwandi E-Commerce Fulfilment Center,Mumbai,"Mankoli Naka, Bhiwandi",Maharashtra,421302,India,19.2813,73.0483,Ambient,18500,9100,440000.00,Available,DEMO DATA,true
+Peenya Cold Chain & Pharma Vault,Bengaluru,"Peenya Industrial Area Phase II",Karnataka,560058,India,13.0285,77.5197,Cold storage,9000,3100,360000.00,Available,DEMO DATA,true
+Chakan Smart Distribution Terminal,Pune,"Chakan MIDC Phase III",Maharashtra,410501,India,18.7606,73.8636,Industrial,11000,4000,275000.00,Available,DEMO DATA,true

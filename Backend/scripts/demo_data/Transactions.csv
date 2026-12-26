@@ -1,0 +1,4 @@
+﻿transaction_id,order_id,amount_inr,payment_date,status
+TX01,PO001,8400,2026-12-10,paid
+TX02,PO002,14400,2026-12-11,paid
+TX03,PO003,10640,2026-12-12,paid

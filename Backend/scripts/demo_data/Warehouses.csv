@@ -1,0 +1,7 @@
+﻿warehouse_id,name,owner_id,location_id,latitude_demo,longitude_demo,total_m2,occupied_m2,available_m2,rent_inr_m2_month,status
+WH01,Patancheru Demo Hub,W01,L01,17.5353,78.2675,2000,800,1200,145,active
+WH02,Medchal Demo Hub,W01,L02,17.6328,78.4844,3000,1000,2000,135,active
+WH03,Shamshabad Demo Hub,W01,L03,17.2433,78.4324,2500,500,2000,180,active
+WH04,Uppal Demo Hub,W02,L04,17.4088,78.5621,1800,1800,0,160,full
+WH05,Sangareddy Demo Hub,W02,L05,17.6278,78.0897,4000,1200,2800,110,active
+WH06,Jeedimetla Demo Hub,W02,L06,17.5181,78.451,2200,600,1600,155,active

@@ -1,0 +1,4 @@
+﻿event_id,account_id,event,reference_id,date
+E01,W01,proposal published,P02,2026-12-16
+E02,C01,request submitted,R03,2026-12-17
+E03,S01,order dispatched,PO004,2026-12-14

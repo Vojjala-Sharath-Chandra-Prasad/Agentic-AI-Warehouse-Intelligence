@@ -1,0 +1,5 @@
+﻿delivery_id,order_id,carrier_demo,packed_qty,sent_qty,delivered_qty,dispatch_date,delivery_date,status
+DL01,PO001,Demo Freight,200,200,200,2026-12-09,2026-12-10,delivered
+DL02,PO002,Demo Freight,80,80,80,2026-12-10,2026-12-11,delivered
+DL03,PO003,Demo Freight,112,112,112,2026-12-11,2026-12-12,delivered
+DL04,PO004,Demo Freight,10,10,0,2026-12-14,,in_transit
